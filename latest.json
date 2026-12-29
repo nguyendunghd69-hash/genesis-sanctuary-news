@@ -1,0 +1,20 @@
+{
+  "latest": "0.2.0",
+  "minimum": "0.2.0",
+  "notes": {
+    "vi": [
+      "Công viên có ngày và đêm: đèn đường, cửa sổ sáng, trăng sao và đom đóm",
+      "Đấu trường mới: thú có nhiều đòn đánh hơn và có nút tua nhanh",
+      "Tiến sĩ Trâm hướng dẫn từng bước và kể chuyện về công viên",
+      "Nâng cấp chuồng, chỉnh gen bằng DNA và Quỹ bảo tồn",
+      "Game báo khi có bản mới và cất riêng một bản công viên trước mỗi lần cập nhật"
+    ],
+    "en": [
+      "The park now has day and night: street lamps, lit windows, a starry sky and fireflies",
+      "New arena: animals have more moves, and you can fast-forward fights",
+      "Dr. Trâm guides you step by step and tells the story of the park",
+      "Enclosure upgrades, gene editing with DNA and the Conservation Fund",
+      "The game tells you about new versions and keeps a copy of your park before every update"
+    ]
+  }
+}
